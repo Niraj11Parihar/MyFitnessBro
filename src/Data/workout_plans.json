@@ -1,0 +1,25 @@
+[{
+    "plan_id": 1,
+    "plan_image_url": "https://images.pexels.com/photos/1552249/pexels-photo-1552249.jpeg",
+    "plan_title": "Full Body Strength",
+    "plan_subtitle": "Build muscle & increase power"
+  },
+  {
+    "plan_id": 2,
+    "plan_image_url": "https://flexfitnessapp.com/_next/image/?url=https%3A%2F%2Fstorage.googleapis.com%2Fflex-web-media-prod%2Fcontent%2Fimages%2Fwp-content%2Fuploads%2F2024%2F06%2Fkettlebell-hiit-workout-cover.jpg&w=640&q=75",
+    "plan_title": "HIIT Cardio Blast",
+    "plan_subtitle": "Burn calories & improve stamina"
+  },
+  {
+    "plan_id": 3,
+    "plan_image_url": "https://images.pexels.com/photos/4056723/pexels-photo-4056723.jpeg",
+    "plan_title": "Core & Abs",
+    "plan_subtitle": "Strengthen your core & improve balance"
+  },
+  {
+    "plan_id": 4,
+    "plan_image_url": "https://i0.wp.com/humankinetics.me/wp-content/uploads/2022/05/arm-back-muscles-e1652800964899.jpeg?w=1000&ssl=1",
+    "plan_title": "Strength & Conditioning",
+    "plan_subtitle": "Enhance strength & overall fitness"
+  }
+]

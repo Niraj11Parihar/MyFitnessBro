@@ -1,0 +1,188 @@
+{
+  "breakfast": [{
+      "id": 1,
+      "name": "Avocado Toast",
+      "calories": 320,
+      "protein": 10,
+      "carbs": 35,
+      "fat": 18,
+      "image": "https://veganhuggs.com/wp-content/uploads/2023/02/white-bean-avocado-toast.jpg",
+      "recipe": [
+        "Toast whole grain bread",
+        "Mash avocado with lemon, salt, and pepper",
+        "Spread on toast and top with cherry tomatoes"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Greek Yogurt Bowl",
+      "calories": 280,
+      "protein": 20,
+      "carbs": 25,
+      "fat": 12,
+      "image": "https://i1.wp.com/www.kiwiandcarrot.com/wp-content/uploads/2018/01/BLOG-4-4.jpg?resize=680%2C958&ssl=1",
+      "recipe": [
+        "Spoon Greek yogurt into a bowl",
+        "Top with mixed berries and almonds",
+        "Drizzle honey and sprinkle chia seeds"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Oatmeal with Banana",
+      "calories": 300,
+      "protein": 8,
+      "carbs": 50,
+      "fat": 7,
+      "image": "https://www.fivehearthome.com/wp-content/uploads/2023/09/Peanut-Butter-Banana-Oatmeal-Recipe-by-FiveHeartHome_1200pxFeatured-1.jpg",
+      "recipe": [
+        "Cook oats with almond milk",
+        "Slice banana and add on top",
+        "Sprinkle cinnamon and walnuts"
+      ]
+    }
+  ],
+  "lunch": [{
+      "id": 3,
+      "name": "Quinoa Salad",
+      "calories": 420,
+      "protein": 15,
+      "carbs": 55,
+      "fat": 18,
+      "image": "https://cdn.loveandlemons.com/wp-content/uploads/2020/08/quinoa-salad.jpg",
+      "recipe": [
+        "Cook quinoa and let it cool",
+        "Mix with cucumber, tomatoes, and feta",
+        "Drizzle olive oil and lemon juice"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Chicken Wrap",
+      "calories": 380,
+      "protein": 25,
+      "carbs": 35,
+      "fat": 16,
+      "image": "https://www.awesomecuisine.com/wp-content/uploads/2013/07/Grilled-Chicken-Wrap.jpg",
+      "recipe": [
+        "Warm tortilla and spread hummus",
+        "Add grilled chicken, lettuce, and tomato",
+        "Roll up tightly and slice in half"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Turkey Sandwich",
+      "calories": 400,
+      "protein": 28,
+      "carbs": 40,
+      "fat": 12,
+      "image": "https://stordfkenticomedia.blob.core.windows.net/df-us/rms/media/recipesmedia/recipes/foodservice/desktop%20images/2019/jan/2019_com_alfredo-dijon-turkey-sandwich_900x600.jpg?ext=.jpg",
+      "recipe": [
+        "Layer turkey, spinach, and tomato on bread",
+        "Spread mustard for flavor",
+        "Press sandwich and serve"
+      ]
+    }
+  ],
+  "dinner": [{
+      "id": 5,
+      "name": "Salmon with Veggies",
+      "calories": 480,
+      "protein": 35,
+      "carbs": 25,
+      "fat": 28,
+      "image": "https://instantpoteats.com/wp-content/uploads/2017/02/instant-pot-salmon-vegetables-800.jpg",
+      "recipe": [
+        "Season salmon with garlic and lemon",
+        "Roast with broccoli, carrots, and peppers",
+        "Serve warm with olive oil drizzle"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Vegetable Stir Fry",
+      "calories": 350,
+      "protein": 12,
+      "carbs": 45,
+      "fat": 15,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_ZRkUfrveFnAgNkXzDdxYx0AYDOn_Gw4Jwg&s",
+      "recipe": [
+        "Stir fry tofu and veggies in olive oil",
+        "Add garlic, ginger, and soy sauce",
+        "Cook until crisp and serve hot"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Grilled Chicken with Brown Rice",
+      "calories": 500,
+      "protein": 40,
+      "carbs": 50,
+      "fat": 15,
+      "image": "https://theschmidtywife.com/wp-content/uploads/2020/06/plate-Grilled-Teriyaki-Chicken-480x480.jpg",
+      "recipe": [
+        "Grill chicken breast with garlic and oil",
+        "Cook brown rice until fluffy",
+        "Serve with steamed green beans"
+      ]
+    }
+  ],
+  "snacks": [{
+      "id": 7,
+      "name": "Protein Shake",
+      "calories": 180,
+      "protein": 25,
+      "carbs": 10,
+      "fat": 5,
+      "image": "https://builtforathletes.com/cdn/shop/articles/High_protein_smoothie.jpg?v=1645518388",
+      "recipe": [
+        "Blend protein powder, almond milk, and banana",
+        "Add peanut butter for flavor",
+        "Serve chilled"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Apple with Almond Butter",
+      "calories": 200,
+      "protein": 5,
+      "carbs": 25,
+      "fat": 10,
+      "image": "https://cleananddelicious.com/wp-content/uploads/2015/09/Apple-Slices-640.jpg",
+      "recipe": [
+        "Slice apple into wedges",
+        "Spread almond butter on slices",
+        "Sprinkle with cinnamon"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Trail Mix",
+      "calories": 250,
+      "protein": 8,
+      "carbs": 20,
+      "fat": 15,
+      "image": "https://laddubox.in/cdn/shop/products/TrailMix.png?v=1627291830",
+      "recipe": [
+        "Mix almonds, cashews, cranberries, seeds, and chocolate",
+        "Store in a jar",
+        "Snack anytime"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Hummus with Veggie Sticks",
+      "calories": 220,
+      "protein": 6,
+      "carbs": 30,
+      "fat": 9,
+      "image": "https://i.ytimg.com/vi/-fEz4vJzX18/sddefault.jpg",
+      "recipe": [
+        "Cut carrots, cucumber, and celery",
+        "Scoop hummus into a bowl",
+        "Dip veggies and enjoy"
+      ]
+    }
+  ]
+}

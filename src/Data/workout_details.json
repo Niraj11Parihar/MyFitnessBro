@@ -1,0 +1,232 @@
+{
+  "workout_plans": [{
+      "plan_id": 1,
+      "plan_title": "Strength Training",
+      "plan_subtitle": "Build muscle and increase strength",
+      "plan_image_url": "https://image.shutterstock.com/image-photo/bodybuilder-lifting-barbell-gym-600w-1942253557.jpg",
+      "plan_description": "This strength training program focuses on compound movements that target multiple muscle groups simultaneously. It's designed to build foundational strength and muscle mass through progressive overload. Each exercise should be performed with proper form, focusing on controlled movements and mind-muscle connection.",
+      "hypertrophy_principles": "For optimal hypertrophy, focus on these principles:\n• Use 70-80% of your 1RM for 8-12 reps\n• Maintain 60-90 seconds rest between sets\n• Focus on time under tension, especially the eccentric phase\n• Progressive overload: gradually increase weight or reps over time\n• Proper nutrition with adequate protein intake (1.6-2.2g per kg of body weight)",
+      "workouts": [{
+          "workout_id": 1,
+          "workout_image_url": "https://imagely.mirafit.co.uk/wp/wp-content/uploads/2024/02/sumo-squat-with-Mirafit-Barbell-1024x681.jpg",
+          "workout_name": "Barbell Squats",
+          "workout_description": "The king of all exercises, squats target your quads, hamstrings, glutes, and core. They stimulate hormone production that benefits overall muscle growth.",
+          "reps_sets": "4 sets of 8-10 reps",
+          "execution_tips": "1. Stand with feet shoulder-width apart\n2. Keep chest up and back straight\n3. Lower until thighs are parallel to floor\n4. Drive through heels to return to start",
+          "hypertrophy_tips": "For hypertrophy, use 70-80% of your 1RM for 8-12 reps. Focus on time under tension and the eccentric (lowering) phase. Squats stimulate overall muscle growth through systemic hormone response.",
+          "pro_tips": "• Warm up thoroughly before heavy sets\n• Use a weightlifting belt for heavy loads\n• Consider squat shoes for better ankle mobility\n• Film your form periodically to check technique",
+          "muscles_targeted": ["Quadriceps", "Hamstrings", "Glutes", "Core"],
+          "variations": ["Goblet Squats", "Front Squats", "Box Squats"]
+        },
+        {
+          "workout_id": 2,
+          "workout_image_url": "https://www.barbellmedicine.com/wp-content/uploads/2023/10/The-Bench-Press.jpg",
+          "workout_name": "Barbell Bench Press",
+          "workout_description": "The classic upper body compound movement that primarily targets the chest, shoulders, and triceps.",
+          "reps_sets": "4 sets of 8-10 reps",
+          "execution_tips": "1. Lie on bench with feet flat on floor\n2. Grip bar slightly wider than shoulders\n3. Lower bar to mid-chest with control\n4. Press explosively to starting position",
+          "hypertrophy_tips": "Hypertrophy range is 8-12 reps with 60-90 seconds rest between sets. Focus on mind-muscle connection with chest. Include variations like incline and decline for complete development.",
+          "pro_tips": "• Retract shoulder blades for stability\n• Drive through your legs to create full-body tension\n• Touch the same spot on your chest each rep for consistency\n• Use a spotter for heavy sets",
+          "muscles_targeted": ["Pectorals", "Anterior Deltoids", "Triceps"],
+          "variations": ["Incline Bench Press", "Dumbbell Press", "Close-Grip Bench Press"]
+        },
+        {
+          "workout_id": 3,
+          "workout_image_url": "https://onnitacademy.imgix.net/2014/09/EXV_BB_Row.jpg",
+          "workout_name": "Bent-Over Rows",
+          "workout_description": "A fundamental back exercise that builds thickness in the lats, rhomboids, and traps while engaging the entire posterior chain.",
+          "reps_sets": "4 sets of 8-10 reps",
+          "execution_tips": "1. Hinge at hips with slight knee bend\n2. Keep back straight and core engaged\n3. Pull bar toward lower chest\n4. Squeeze shoulder blades together",
+          "hypertrophy_tips": "Aim for 3-4 sets of 8-12 reps. Squeeze at the top of the movement for maximum back engagement. This compound movement stimulates multiple back muscles simultaneously.",
+          "pro_tips": "• Keep your neck in line with your spine\n• Think about pulling with your elbows, not your hands\n• Use straps if grip is limiting factor\n• Maintain the same back angle throughout the set",
+          "muscles_targeted": ["Latissimus Dorsi", "Rhomboids", "Trapezius", "Posterior Deltoids"],
+          "variations": ["Pendlay Rows", "T-Bar Rows", "Dumbbell Rows"]
+        },
+        {
+          "workout_id": 4,
+          "workout_image_url": "https://post.healthline.com/wp-content/uploads/2022/05/Push-press-body.jpg",
+          "workout_name": "Standing Overhead Press",
+          "workout_description": "A classic shoulder builder that targets the deltoids while engaging the core and upper back for stability.",
+          "reps_sets": "3 sets of 8-10 reps",
+          "execution_tips": "1. Stand with feet shoulder-width apart\n2. Grip bar just wider than shoulders\n3. Press bar overhead until arms are straight\n4. Lower with control to shoulder level",
+          "hypertrophy_tips": "Perform 3-4 sets of 8-12 reps. Keep core tight to protect lower back. This exercise builds impressive shoulder caps and stimulates upper chest fibers.",
+          "pro_tips": "• Brace your core like you're about to be punched\n• Squeeze glutes to protect your lower back\n• Press your head forward as the bar passes your face\n• Use your legs for stability, not momentum",
+          "muscles_targeted": ["Deltoids", "Triceps", "Upper Chest", "Core"],
+          "variations": ["Push Press", "Seated Dumbbell Press", "Landmine Press"]
+        }
+      ]
+    },
+    {
+      "plan_id": 2,
+      "plan_title": "Cardio Blast",
+      "plan_subtitle": "High-intensity cardio workout",
+      "plan_image_url": "https://image.shutterstock.com/image-photo/group-fitness-people-working-out-600w-1925340620.jpg",
+      "plan_description": "This high-intensity cardio program is designed to improve cardiovascular endurance, burn calories, and boost metabolism. The exercises combine explosive movements with brief recovery periods to maximize fat burning and improve athletic performance.",
+      "hypertrophy_principles": "While primarily for cardiovascular health, these exercises can contribute to muscular endurance:\n• Focus on form and control to prevent injury\n• Maintain high intensity with proper breathing\n• Progressive overload by increasing duration or decreasing rest time\n• Combine with strength training for balanced fitness",
+      "workouts": [{
+          "workout_id": 5,
+          "workout_image_url": "https://www.themanual.com/wp-content/uploads/sites/9/2021/11/jumping-jacks-e1741294756490.jpg?p=1",
+          "workout_name": "Jumping Jacks",
+          "workout_description": "A full-body cardiovascular exercise that improves coordination and warms up the entire body.",
+          "reps_sets": "4 sets of 45 seconds",
+          "execution_tips": "1. Start standing with arms at sides\n2. Jump while spreading legs and raising arms\n3. Return to starting position\n4. Maintain steady rhythm",
+          "hypertrophy_tips": "While primarily cardiovascular, high-volume jumping jacks can contribute to leg endurance and minor hypertrophy in fast-twitch fibers when performed explosively.",
+          "pro_tips": "• Land softly to protect your joints\n• Breathe in rhythm with your movements\n• Keep your core engaged throughout\n• Use as dynamic warm-up before strength training",
+          "muscles_targeted": ["Quadriceps", "Calves", "Shoulders", "Core"],
+          "variations": ["Power Jacks", "Squat Jacks", "Cross Jacks"]
+        },
+        {
+          "workout_id": 6,
+          "workout_image_url": "https://barbend.com/wp-content/uploads/2023/07/mountain-climbers-featured-barbend.com_.jpg",
+          "workout_name": "Mountain Climbers",
+          "workout_description": "A dynamic core exercise that also provides cardiovascular benefits by simulating running motion.",
+          "reps_sets": "4 sets of 45 seconds",
+          "execution_tips": "1. Start in high plank position\n2. Drive knees toward chest alternately\n3. Keep core engaged and back flat\n4. Maintain controlled breathing",
+          "hypertrophy_tips": "Focus on core engagement and controlled movement. High reps (30+ per set) can contribute to core endurance and definition.",
+          "pro_tips": "• Maintain a straight back throughout\n• Keep your shoulders over your wrists\n• Increase speed gradually as you warm up\n• Focus on bringing knees to chest, not just moving feet",
+          "muscles_targeted": ["Core", "Shoulders", "Hip Flexors", "Chest"],
+          "variations": ["Cross-Body Mountain Climbers", "Sliding Mountain Climbers", "Slow Mountain Climbers"]
+        },
+        {
+          "workout_id": 7,
+          "workout_image_url": "https://i0.wp.com/www.muscleandfitness.com/wp-content/uploads/2017/04/burpee-1109.jpg?w=1300&h=731&crop=1&quality=86&strip=all",
+          "workout_name": "Burpees",
+          "workout_description": "The ultimate full-body exercise that combines strength and cardio elements for maximum calorie burn.",
+          "reps_sets": "4 sets of 45 seconds",
+          "execution_tips": "1. From standing, drop into squat position\n2. Kick feet back to plank position\n3. Perform push-up\n4. Jump feet forward and explode upward",
+          "hypertrophy_tips": "This full-body movement stimulates multiple muscle groups. For hypertrophy benefits, add a push-up and jump at the top of each rep.",
+          "pro_tips": "• Maintain a steady breathing pattern\n• Land softly after the jump to reduce impact\n• Keep your core engaged throughout the movement\n• Scale intensity by stepping back instead of jumping",
+          "muscles_targeted": ["Full Body", "Chest", "Legs", "Core"],
+          "variations": ["No-Push-Up Burpees", "Box Jump Burpees", "Weighted Burpees"]
+        },
+        {
+          "workout_id": 8,
+          "workout_image_url": "https://www.dmoose.com/cdn/shop/articles/1_6b793634-0383-42bd-b5a5-dab82794e1a3.jpg?v=1648742482",
+          "workout_name": "High Knees",
+          "workout_description": "An explosive cardio exercise that improves coordination, agility, and cardiovascular endurance.",
+          "reps_sets": "4 sets of 45 seconds",
+          "execution_tips": "1. Stand with feet hip-width apart\n2. Drive knees upward toward chest\n3. Pump arms vigorously\n4. Land softly on balls of feet",
+          "hypertrophy_tips": "Explosive high knees engage fast-twitch muscle fibers in the legs and core, contributing to muscular endurance and minor hypertrophy.",
+          "pro_tips": "• Land on the balls of your feet\n• Pump your arms vigorously for momentum\n• Keep your torso upright throughout\n• Use for HIIT intervals or as part of warm-up",
+          "muscles_targeted": ["Quadriceps", "Hip Flexors", "Calves", "Core"],
+          "variations": ["High Knees with Twist", "Resistance Band High Knees", "High Knee Sprints"]
+        }
+      ]
+    },
+    {
+      "plan_id": 3,
+      "plan_title": "Core Strength",
+      "plan_subtitle": "Build a strong and stable core",
+      "plan_image_url": "https://image.shutterstock.com/image-photo/young-woman-exercising-abs-gym-600w-1725514168.jpg",
+      "plan_description": "This core strengthening program targets all areas of your abdominal muscles and obliques. A strong core improves posture, enhances athletic performance, and reduces the risk of back pain. Focus on quality of movement rather than quantity.",
+      "hypertrophy_principles": "For core hypertrophy, focus on these principles:\n• Progressive overload through added resistance or difficulty\n• Time under tension with controlled movements\n• Full range of motion for maximum muscle fiber recruitment\n• Mind-muscle connection to properly engage the core\n• Variety of exercises to target all core regions",
+      "workouts": [{
+          "workout_id": 9,
+          "workout_image_url": "https://www.shape.com/thmb/T2GyvzFah3XYR8_L8W16ANWBTXs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/low-plank-hold-b8a63da1ef844f00b6f6a21141ba1d87.jpg",
+          "workout_name": "Plank",
+          "workout_description": "An isometric core exercise that builds endurance and stability throughout the entire core region.",
+          "reps_sets": "3 sets of 60 seconds",
+          "execution_tips": "1. Position elbows under shoulders\n2. Keep body in straight line from head to heels\n3. Engage core and glutes\n4. Breathe steadily throughout hold",
+          "hypertrophy_tips": "Isometric holds like planks build core stability and endurance. For hypertrophy, combine with dynamic core movements.",
+          "pro_tips": "• Don't let your hips sag or rise too high\n• Engage your quads and glutes for stability\n• Breathe steadily throughout the hold\n• Progress by adding time or movement variations",
+          "muscles_targeted": ["Transverse Abdominis", "Rectus Abdominis", "Obliques", "Lower Back"],
+          "variations": ["Side Plank", "Plank with Shoulder Taps", "Weighted Plank"]
+        },
+        {
+          "workout_id": 10,
+          "workout_image_url": "https://storage.googleapis.com/sworkit-assets/images/exercises/standard/middle-frame/supine-bicycle.jpg",
+          "workout_name": "Crunches",
+          "workout_description": "A classic abdominal exercise that targets the rectus abdominis (the 'six-pack' muscles).",
+          "reps_sets": "3 sets of 15-20 reps",
+          "execution_tips": "1. Lie on back with knees bent\n2. Place hands behind head without pulling\n3. Lift shoulder blades off floor\n4. Exhale as you crunch, inhale as you lower",
+          "hypertrophy_tips": "Focus on 15-20 reps per set with a squeeze at the top. Avoid pulling on your neck to isolate abdominal muscles effectively.",
+          "pro_tips": "• Exhale forcefully as you crunch up\n• Avoid pulling on your neck with your hands\n• Focus on curling your upper back off the floor\n• Add resistance for increased difficulty",
+          "muscles_targeted": ["Rectus Abdominis", "Obliques"],
+          "variations": ["Bicycle Crunches", "Reverse Crunches", "Weighted Crunches"]
+        },
+        {
+          "workout_id": 11,
+          "workout_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN3ubY_93P9Z1A_izwUIkUbUG-tbO4exW7_Q&s",
+          "workout_name": "Leg Raises",
+          "workout_description": "An effective lower abdominal exercise that also engages the hip flexors and challenges core stability.",
+          "reps_sets": "3 sets of 12-15 reps",
+          "execution_tips": "1. Lie on back with legs straight\n2. Place hands under glutes for support\n3. Raise legs until perpendicular to floor\n4. Lower with control without touching floor",
+          "hypertrophy_tips": "Perform 12-15 controlled reps per set. Lower legs slowly to maximize time under tension for lower abdominals.",
+          "pro_tips": "• Press your lower back into the floor throughout\n• Control the descent to maximize effectiveness\n• Bend knees slightly if you experience back discomfort\n• Progress by adding ankle weights",
+          "muscles_targeted": ["Lower Abdominals", "Hip Flexors", "Transverse Abdominis"],
+          "variations": ["Hanging Leg Raises", "Bench Leg Raises", "Weighted Leg Raises"]
+        },
+        {
+          "workout_id": 12,
+          "workout_image_url": "data:image/jpeg;base64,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",
+          "workout_name": "Russian Twists",
+          "workout_description": "A dynamic core exercise that targets the obliques and improves rotational strength.",
+          "reps_sets": "3 sets of 20-30 reps",
+          "execution_tips": "1. Sit on floor with knees bent\n2. Lean back to engage core\n3. Twist torso side to side\n4. Keep movement controlled",
+          "hypertrophy_tips": "Use additional weight for hypertrophy benefits. Aim for 12-15 reps per side with controlled rotation to engage obliques fully.",
+          "pro_tips": "• Keep your movements controlled, not jerky\n• Rotate from your torso, not just your arms\n• Hold a weight or medicine ball for added resistance\n• Keep your feet off the floor for increased core engagement",
+          "muscles_targeted": ["Obliques", "Transverse Abdominis", "Rectus Abdominis"],
+          "variations": ["Weighted Russian Twists", "Feet-Elevated Twists", "Medicine Ball Twists"]
+        }
+      ]
+    },
+    {
+      "plan_id": 4,
+      "plan_title": "Strength & Conditioning",
+      "plan_subtitle": "Build explosive power and functional strength",
+      "plan_image_url": "https://www.thetimes.com/imageserver/image/%2F2eef732b-b33f-44a6-81be-eb8ea05d09b9.jpg?crop=3001%2C1688%2C100%2C0&resize=360",
+      "plan_description": "This program is designed to improve raw strength, explosive power, and combat-ready conditioning. Inspired by wrestlers and boxers, it focuses on compound lifts, loaded carries, and high-intensity conditioning drills that build endurance, resilience, and athletic dominance.",
+      "hypertrophy_principles": "For strength and conditioning hypertrophy, focus on these principles:\n• Prioritize compound and functional movements\n• Use progressive overload with heavy resistance\n• Include explosive power training (slams, jumps, carries)\n• Maintain strict form with controlled tempo\n• Combine strength training with conditioning for complete development",
+      "workouts": [{
+          "workout_id": 13,
+          "workout_image_url": "https://hips.hearstapps.com/hmg-prod/images/trap-bar-farmers-walk-640ddd9a8bed7.jpg?crop=1.00xw:0.700xh;0,0.141xh&resize=980:*",
+          "workout_name": "Farmer’s Walk",
+          "workout_description": "A functional loaded carry that develops grip strength, core stability, and overall conditioning.",
+          "reps_sets": "4 sets of 40 meters",
+          "execution_tips": "1. Hold heavy dumbbells or farmer handles at your sides\n2. Keep chest upright and core tight\n3. Walk steadily without leaning to the sides\n4. Control each step for balance and stability",
+          "hypertrophy_tips": "Progress by increasing weight or distance each week. Focus on grip and posture.",
+          "pro_tips": "• Avoid shrugging shoulders\n• Keep steps controlled, not rushed\n• Use straps only if grip is limiting progress",
+          "muscles_targeted": ["Forearms", "Traps", "Core", "Legs"],
+          "variations": ["Single-Arm Carry", "Overhead Carry", "Suitcase Carry"]
+        },
+        {
+          "workout_id": 14,
+          "workout_image_url": "https://cdn.mos.cms.futurecdn.net/Wjoz4KUgVrDDvWniVX4ZXJ.jpg",
+          "workout_name": "Sled Push",
+          "workout_description": "A conditioning and strength drill that builds lower body power and cardiovascular endurance.",
+          "reps_sets": "6 pushes of 20–30 meters",
+          "execution_tips": "1. Lean forward slightly with hands on sled\n2. Drive explosively with legs\n3. Keep core braced and back neutral\n4. Push continuously until distance is covered",
+          "hypertrophy_tips": "Increase sled load progressively to challenge both strength and endurance.",
+          "pro_tips": "• Use short, powerful steps\n• Avoid arching your back\n• Excellent finisher for combat athletes",
+          "muscles_targeted": ["Quads", "Glutes", "Hamstrings", "Calves", "Core"],
+          "variations": ["Backward Sled Drag", "Low Handle Push"]
+        },
+        {
+          "workout_id": 15,
+          "workout_image_url": "https://i0.wp.com/www.muscleandfitness.com/wp-content/uploads/2019/08/Guy-On-Beach-Battle-Ropes.jpg?w=1109&h=614&crop=1&quality=86&strip=all",
+          "workout_name": "Battle Ropes",
+          "workout_description": "A high-intensity conditioning tool for explosive upper body endurance and power.",
+          "reps_sets": "5 rounds of 30–40 seconds",
+          "execution_tips": "1. Grip ropes firmly at the ends\n2. Keep a slight bend in knees and brace core\n3. Perform alternating or double slams explosively\n4. Maintain rhythm and breathing",
+          "hypertrophy_tips": "Increase duration or rope thickness over time for progressive overload.",
+          "pro_tips": "• Engage core to prevent lower back strain\n• Stay light on your feet\n• Mix wave and slam variations for variety",
+          "muscles_targeted": ["Shoulders", "Arms", "Core", "Back"],
+          "variations": ["Alternating Waves", "Double Slams", "Side-to-Side Waves"]
+        },
+        {
+          "workout_id": 16,
+          "workout_image_url": "https://hips.hearstapps.com/hmg-prod/images/sandbag-to-shoulder-1591262076.jpg",
+          "workout_name": "Sandbag Shouldering",
+          "workout_description": "A functional movement that mimics wrestling takedown strength while developing full-body power.",
+          "reps_sets": "4 sets of 8–10 reps per side",
+          "execution_tips": "1. Start with sandbag on the ground\n2. Squat and lift bag explosively to one shoulder\n3. Stabilize bag and control descent\n4. Alternate sides each rep",
+          "hypertrophy_tips": "Use heavier sandbags progressively to overload stabilizing muscles.",
+          "pro_tips": "• Keep back straight during the lift\n• Drive with hips and legs, not lower back\n• Excellent for real-world combat strength",
+          "muscles_targeted": ["Legs", "Back", "Core", "Grip"],
+          "variations": ["Sandbag Carry", "Sandbag Clean"]
+        }
+      ]
+    }
+
+  ]
+}
